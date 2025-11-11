@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manajemen Arsip PT KATAMANDARA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <script src="js/auth.js"></script>
+  </head>
+  <body
+    class="min-h-screen bg-gradient-to-br from-blue-800 via-blue-400 to-gray-100 flex flex-col"
+  >
+    <!-- Header -->
+    <header class="p-3 flex justify-between items-center flex-shrink-0">
+      <div class="flex items-center">
+        <img src="images/logo.png" alt="Logo" class="w-10 h-10" />
+        <h1 class="text-white text-xl font-bold ml-2">PT KATAMANDARA</h1>
+      </div>
+      <div class="flex items-center space-x-4">
+        <div class="text-white text-sm md:text-lg" id="datetime"></div>
+        <div class="relative">
+          <button
+            id="userDropdownBtn"
+            class="flex items-center space-x-2 text-white hover:text-blue-300 transition-colors"
+          >
+            <span id="userName" class="text-lg font-medium">User</span>
+            <i class="fas fa-user-circle text-2xl"></i>
+          </button>
+          <div
+            id="userDropdown"
+            class="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg py-2 hidden z-50"
+          >
+            <button
+              id="logoutBtn"
+              class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100 flex items-center space-x-2"
+            >
+              <i class="fas fa-sign-out-alt"></i>
+              <span>Logout</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-4 py-2 overflow-y-auto">
+      <!-- Title -->
+      <div class="text-center mb-4" data-aos="fade-down">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-1">
+          <span id="typed-text"></span>
+        </h2>
+        <p class="text-blue-100 text-2xl md:text-2xl">
+          Electronic Filling System
+        </p>
+      </div>
+
+      <!-- Menu Cards -->
+      <div class="flex justify-center">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-y-6 md:gap-x-8 content-center justify-items-center"
+          style="max-width: 720px"
+        >
+          <!-- Card 1 -->
+          <div
+            class="bg-white/10 backdrop-blur-lg rounded-lg p-4 shadow-md hover:scale-[1.03] transition-all duration-200 text-center w-[300px]"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <a href="surat-masuk.html">
+              <div class="text-white text-3xl mb-2">📥</div>
+              <h3 class="text-lg font-semibold text-white mb-1">
+                Menu Surat Masuk
+              </h3>
+              <p class="text-blue-100 text-xs md:text-lg">
+                Kelola data surat masuk
+              </p>
+            </a>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="bg-white/10 backdrop-blur-lg rounded-lg p-4 shadow-md hover:scale-[1.03] transition-all duration-200 text-center w-[300px]"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <a href="surat-keluar.html">
+              <div class="text-white text-3xl mb-2">📤</div>
+              <h3 class="text-lg font-semibold text-white mb-1">
+                Menu Surat Keluar
+              </h3>
+              <p class="text-blue-100 text-xs md:text-lg">
+                Kelola data surat keluar
+              </p>
+            </a>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="bg-white/10 backdrop-blur-lg rounded-lg p-4 shadow-md hover:scale-[1.03] transition-all duration-200 text-center w-[300px]"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <a href="laporan-masuk.html">
+              <div class="text-white text-3xl mb-2">📊</div>
+              <h3 class="text-lg font-semibold text-white mb-1">
+                Report Surat Masuk
+              </h3>
+              <p class="text-blue-100 text-xs md:text-lg">
+                Laporan surat masuk
+              </p>
+            </a>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="bg-white/10 backdrop-blur-lg rounded-lg p-4 shadow-md hover:scale-[1.03] transition-all duration-200 text-center w-[300px]"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            <a href="laporan-keluar.html">
+              <div class="text-white text-3xl mb-2">📈</div>
+              <h3 class="text-lg font-semibold text-white mb-1">
+                Report Surat Keluar
+              </h3>
+              <p class="text-blue-100 text-xs md:text-lg">
+                Laporan surat keluar
+              </p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer
+      class="bg-blue-900/50 backdrop-blur-lg py-4 text-white text-sm mt-auto"
+    >
+      <div class="px-4 grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div>
+          <h4 class="font-semibold mb-1">PT KATAMANDARA</h4>
+          <p>Jl. Srijaya Negara No. 2, Palembang 30128</p>
+          <p>Tel: 0711-1251-4000 | Fax: 0711-0004-1521</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-1">Kontak</h4>
+          <p>Email: katamandara@gmail.com</p>
+          <p>Website: www.katamandara.com</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-1">Jam Operasional</h4>
+          <p>Senin - Jumat: 08:00 - 17:00</p>
+          <p>Sabtu: 08:00 - 12:00</p>
+        </div>
+      </div>
+      <div class="text-center mt-3 text-xs">
+        &copy; 2024 PT KATAMANDARA. All rights reserved.
+      </div>
+    </footer>
+
+    <script>
+      // AOS Init
+      AOS.init()
+
+      // Typed.js
+      new Typed("#typed-text", {
+        strings: [
+          "Selamat Datang di Platform Manajemen Arsip",
+          "PT KATAMANDARA",
+        ],
+        typeSpeed: 50,
+        backSpeed: 30,
+        loop: true,
+      })
+
+      // DateTime
+      function updateDateTime() {
+        const now = new Date()
+        const options = {
+          weekday: "long",
+          year: "numeric",
+          month: "long",
+          day: "numeric",
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: false,
+        }
+        document.getElementById("datetime").textContent =
+          now.toLocaleDateString("id-ID", options)
+      }
+      updateDateTime()
+      setInterval(updateDateTime, 1000)
+
+      // Set user name from session storage
+      const userName = sessionStorage.getItem("userName") || "User"
+      document.getElementById("userName").textContent = userName
+
+      // User dropdown functionality
+      document
+        .getElementById("userDropdownBtn")
+        .addEventListener("click", function (e) {
+          e.stopPropagation()
+          document.getElementById("userDropdown").classList.toggle("hidden")
+        })
+
+      // Close dropdown when clicking outside
+      document.addEventListener("click", function (e) {
+        const dropdown = document.getElementById("userDropdown")
+        const dropdownBtn = document.getElementById("userDropdownBtn")
+        if (!dropdownBtn.contains(e.target) && !dropdown.contains(e.target)) {
+          dropdown.classList.add("hidden")
+        }
+      })
+
+      // Logout
+      document.getElementById("logoutBtn").addEventListener("click", () => {
+        sessionStorage.removeItem("isLoggedIn")
+        sessionStorage.removeItem("userName")
+        window.location.href = "index.html"
+      })
+    </script>
+  </body>
+</html>

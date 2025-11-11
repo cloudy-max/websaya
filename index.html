@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - PT KATAMANDARA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <style>
+      body {
+        background-image: url("images/login.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+    </style>
+  </head>
+  <body class="h-screen overflow-hidden flex flex-col text-white">
+    <main class="flex-grow grid grid-cols-1 md:grid-cols-2 items-center p-4">
+      <div></div>
+      <div class="flex justify-center md:justify-start">
+        <div class="w-full max-w-md glass-effect rounded-2xl p-8 shadow-2xl">
+          <div class="text-center mb-3">
+            <img
+              src="images/logo.png"
+              alt="PT KATAMANDARA Logo"
+              class="w-24 h-24 mx-auto mb-4"
+            />
+            <h1 class="text-3xl text-gray-800 font-bold">Selamat Datang</h1>
+            <p class="text-gray-800">Silakan masuk untuk melanjutkan</p>
+          </div>
+
+          <form id="loginForm">
+            <div class="mb-3">
+              <label for="username" class="block text-gray-800 mb-2"
+                >Email</label
+              >
+              <div class="relative">
+                <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+                  <i class="fas fa-user text-gray-700"></i>
+                </span>
+                <input
+                  type="password"
+                  id="username"
+                  placeholder="Masukkan Email"
+                  class="w-full pl-10 pr-3 py-2 rounded-lg bg-white/20 placeholder-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label for="password" class="block text-gray-800 mb-2"
+                >Password</label
+              >
+              <div class="relative">
+                <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+                  <i class="fas fa-lock text-gray-700"></i>
+                </span>
+                <input
+                  type="password"
+                  id="password"
+                  placeholder="Masukkan Password"
+                  class="w-full pl-10 pr-3 py-2 rounded-lg bg-white/20 placeholder-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                  required
+                />
+              </div>
+            </div>
+
+            <div>
+              <button
+                type="submit"
+                class="w-full bg-blue-500 hover:bg-blue-600 font-bold py-2 px-4 rounded-lg transition duration-300"
+              >
+                Login
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="w-full p-6">
+      <div
+        class="container mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 text-xs text-center md:text-left"
+      >
+        <div class="flex items-center justify-center md:justify-start gap-3">
+          <div
+            class="w-8 h-8 flex items-center justify-center bg-white/10 rounded-full"
+          >
+            <i class="fas fa-phone-alt text-blue-200"></i>
+          </div>
+          <div>
+            <p class="font-bold">Telepon</p>
+            <p>0711-1251-4000</p>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-center md:justify-start gap-3">
+          <div
+            class="w-8 h-8 flex items-center justify-center bg-white/10 rounded-full"
+          >
+            <i class="fas fa-envelope text-blue-200"></i>
+          </div>
+          <div>
+            <p class="font-bold">Email</p>
+            <p>katamandara@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-center md:justify-start gap-3">
+          <div
+            class="w-8 h-8 flex items-center justify-center bg-white/10 rounded-full"
+          >
+            <i class="fas fa-map-marker-alt text-blue-200"></i>
+          </div>
+          <div>
+            <p class="font-bold">Alamat</p>
+            <p>0711-1251-4000</p>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-center md:justify-start gap-3">
+          <div
+            class="w-8 h-8 flex items-center justify-center bg-white/10 rounded-full"
+          >
+            <i class="fas fa-globe text-blue-200"></i>
+          </div>
+          <div>
+            <p class="font-bold">Laman</p>
+            <p>www.katamandara.com</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/login.js"></script>
+  </body>
+</html>
